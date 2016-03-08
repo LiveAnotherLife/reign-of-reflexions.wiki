@@ -15,15 +15,16 @@ AGI Rogue (Human)
 INT Priest (Human)
 * INT Inquisitor (Human)
 * INT Bishop (Human)
+
 ## Sylvan Brotherhood
 
+STR Blacksmith (Elf)
+* STR Mastersmith (Elf)
+* STR Lunar Lancer (Elf)
 
-*			STR Blacksmith (Elf)
-*				STR Mastersmith (Elf)
-*				STR Lunar Lancer (Elf)
-*			AGI Blade Dancer (Elf)
-*				AGI Death Dancer (Elf)
-*				AGI Wind Dancer (Elf)
+AGI Blade Dancer (Elf)
+* AGI Death Dancer (Elf)
+* AGI Wind Dancer (Elf)
 *			AGI Scout (Elf)
 *				AGI Sentinel (Elf)
 *				AGI Ranger (Elf)
