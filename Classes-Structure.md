@@ -2,13 +2,13 @@
 
 ## Holy Empire
 
-STR [Footman](https://github.com/LiveAnotherLife/reign-of-reflexions/wiki/Footman#footman) (Human)
-* STR Knight (Human)
+- STR [Footman](https://github.com/LiveAnotherLife/reign-of-reflexions/wiki/Footman#footman) (Human)
+-      STR Knight (Human)
 * STR Commander (Human)
 * STR Paladin (Human)
 * STR Guardian (Human)
 
-AGI Rogue (Human)
+AGI [Rogue](https://github.com/LiveAnotherLife/reign-of-reflexions/wiki/Rogue) (Human)
 * AGI Corsair (Human)
 * AGI Bard (Human)
 
