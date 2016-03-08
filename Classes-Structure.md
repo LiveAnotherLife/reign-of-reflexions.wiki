@@ -1,19 +1,19 @@
 Classes:
-1. Alliance:
-1.1 Holy Empire
-1.1.1 STR Footman (Human)
-1.1.1.1 STR Knight (Human)
-1.1.1.2 STR Commander (Human)
-1.1.1.3 STR Paladin (Human)
-1.1.1.4 STR Guardian (Human)
-1.1.2 AGI Rogue (Human)
-1.1.2.1 AGI Corsair (Human)
-1.1.2.1 AGI Bard (Human)
-1.1.3 INT Priest (Human)
-1.1.3.1 INT Inquisitor (Human)
-1.1.3.2 INT Bishop (Human)
-1.2 Sylvan Brotherhood
-STR Blacksmith (Elf)
+	Alliance:
+		Holy Empire
+			STR Footman (Human)
+				STR Knight (Human)
+				STR Commander (Human)
+				STR Paladin (Human)
+				STR Guardian (Human)
+			AGI Rogue (Human)
+				AGI Corsair (Human)
+				AGI Bard (Human)
+			INT Priest (Human)
+				INT Inquisitor (Human)
+				INT Bishop (Human)
+		Sylvan Brotherhood
+			STR Blacksmith (Elf)
 				STR Mastersmith (Elf)
 				STR Lunar Lancer (Elf)
 			AGI Blade Dancer (Elf)
