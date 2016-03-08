@@ -35,7 +35,7 @@
 * 			INT Mechanic (Dwarf)
 * 				INT Artificer (Dwarf)
 * 				INT Demoman (Dwarf)
-* 		Knowledge Circle
+>>> 		Knowledge Circle
 * 			STR Adventurer (Man of Sand/Rakshas)
 * 				STR Wind Sword (Man of Sand/Rakshas)
 * 				STR Battle Mage (Man of Sand)
@@ -48,8 +48,8 @@
 * 			INT Mage (Man of Sand/Rakshas)
 * 				INT Sage (Man of Sand/Rakshas)
 * 				INT Wizard (Man of Sand)
-* 	Horde:
-* 		Savage Tribes
+>> 	Horde:
+>>> 		Savage Tribes
 * 			STR Grunt (Orc)
 * 				STR Warmonger (Orc)
 * 				STR Berserk (Orc)
@@ -59,7 +59,7 @@
 * 			INT Shaman (Orc/Troll/Goblin)
 * 				INT Blood Priest (Orc/Troll)
 * 				INT Spirit Speaker (Troll/Goblin)
-* 		League of Shadows
+>>> 		League of Shadows
 * 			STR Gatekeeper (Minotaur)
 * 				STR Overseer (Minotaur)
 * 				STR Bodyguard (Minotaur)
@@ -69,7 +69,7 @@
 * 			INT Shadowmage (Dark Elf/Minotaur)
 * 				INT Sorcerer (Dark Elf)
 * 				INT Warlock (Dark Elf/Minotaur)
-* 		Eternal Mortalis
+>>> 		Eternal Mortalis
 * 			STR Black Knight (Human)
 * 				STR Death Knight (Undead)
 * 				STR Butcher (Undead)
@@ -84,7 +84,7 @@
 * 				INT Lich (Undead)
 * 				INT Embalmer (Human)
 * 				INT Fate Weaver (Undead)
-* 		Reign of Chaos
+>>> 		Reign of Chaos
 * 			STR Chaos Knight (Cursed)
 * 				STR Chaos Lord (Cursed)
 * 			STR Juggernaut (Demon)
@@ -99,8 +99,8 @@
 * 			INT Demonist (Cursed)
 * 				INT Pyromancer (Cursed)
 * 				INT Hellcaller (Cursed)
-* 	Neutral:
-* 		Black Marsh
+>> 	Neutral:
+>>>		Black Marsh
 * 			STR Beater (Argon/Gnoll)
 * 				STR Vyvern Rider (Argon)
 * 				STR Basilisk Rider (Gnoll)
@@ -110,7 +110,7 @@
 * 			INT Witcher (Argon/Gnoll)
 * 				INT Witch Doctor (Gnoll)
 * 				INT Alteration Adept (Argon)
-* 		Pandorium
+>>> 		Pandorium
 * 			STR Brawler (Grizzly/Panda/Polar)
 * 				STR Brewer (Grizzly/Panda)
 * 				STR Gladiator (Grizzly/Polar)
@@ -120,7 +120,7 @@
 * 			INT Magic Monk (Koala/Polar)
 * 				INT Icebreaker (Polar)
 * 				INT Peacemaker (Koala)
-* 		Deluge Cult
+>>> 		Deluge Cult
 * 			STR Fighter (Shark)
 * 				STR Tidehunter (Shark)
 * 				STR Pirate (Shark)
