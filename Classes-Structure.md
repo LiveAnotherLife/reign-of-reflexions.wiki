@@ -141,33 +141,45 @@ INT Demonist (Cursed)
 # Neutral
 
 ## Black Marsh
-*			STR Beater (Argon/Gnoll)
-*				STR Vyvern Rider (Argon)
-*				STR Basilisk Rider (Gnoll)
-*			AGI Beast Hunter (Argon/Gnoll)
-*				AGI Beast Master (Gnoll)
-*				AGI Trapper (Argon)
-*			INT Witcher (Argon/Gnoll)
-*				INT Witch Doctor (Gnoll)
-*				INT Alteration Adept (Argon)
-*		Pandorium
-*			STR Brawler (Grizzly/Panda/Polar)
-*				STR Brewer (Grizzly/Panda)
-*				STR Gladiator (Grizzly/Polar)
-*			AGI Might Monk (Panda)
-*				AGI Taekwondoist (Panda)
-*				AGI Drunken Fist (Panda)
-*			INT Magic Monk (Koala/Polar)
-*				INT Icebreaker (Polar)
-*				INT Peacemaker (Koala)
-*		Deluge Cult
-*			STR Fighter (Shark)
-*				STR Tidehunter (Shark)
-*				STR Pirate (Shark)
-*			AGI Samurai (Naga)
-*				AGI Shogun (Naga)
-*			AGI Gorgona (Medusa)
-*				AGI Silence Overlord (Medusa)
-*			INT Cult Disciple (Medusa/Naga)
-*				INT Flood Conjurer (Medusa)
-*				INT Coral Priest (Naga)
+
+STR Beater (Argon/Gnoll)
+* STR Vyvern Rider (Argon)
+* STR Basilisk Rider (Gnoll)
+
+AGI Beast Hunter (Argon/Gnoll)
+* AGI Beast Master (Gnoll)
+* AGI Trapper (Argon)
+
+INT Witcher (Argon/Gnoll)
+* INT Witch Doctor (Gnoll)
+* INT Alteration Adept (Argon)
+
+## Pandorium
+
+STR Brawler (Grizzly/Panda/Polar)
+* STR Brewer (Grizzly/Panda)
+* STR Gladiator (Grizzly/Polar)
+
+AGI Might Monk (Panda)
+* AGI Taekwondoist (Panda)
+* AGI Drunken Fist (Panda)
+
+INT Magic Monk (Koala/Polar)
+* INT Icebreaker (Polar)
+* INT Peacemaker (Koala)
+
+## Deluge Cult
+
+STR Fighter (Shark)
+* STR Tidehunter (Shark)
+* STR Pirate (Shark)
+
+AGI Samurai (Naga)
+* AGI Shogun (Naga)
+
+AGI Gorgona (Medusa)
+* AGI Silence Overlord (Medusa)
+
+INT Cult Disciple (Medusa/Naga)
+* INT Flood Conjurer (Medusa)
+* INT Coral Priest (Naga)
