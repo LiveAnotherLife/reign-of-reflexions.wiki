@@ -6,6 +6,7 @@ STR Footman (Human)
 * STR Commander (Human)
 * STR Paladin (Human)
 * STR Guardian (Human)
+
 AGI Rogue (Human)
 * AGI Corsair (Human)
 * AGI Bard (Human)
