@@ -1,23 +1,23 @@
 # Footman
-Translate: Пехотинец.  
-Main stat: STR.  
-Race: Human.      
-Attack type: Melee.    
-Role: Melee DPS, Melee Tank, Durable.  
-Weapon: Sword, Axe, Mace, Spear.  
-Armor: Heavy, Shield.  
-Skills: Leadership, Sword Mastery, Spear Mastery, Heavy Armor Mastery, Shield Mastery, Endurance.  
-Abilities: Endure (hit's don't stop you), Challenge Strike (force target to attack you), Crushing Blow (lowers target's def), Bash (Nuke, Stun).  
-Base Stats:  
-STR 16 AGI 11 INT 8  
-Stats Growth:  
+**Translate:** Пехотинец.  
+**Main stat:** STR.  
+**Race:** Human.      
+**Attack type:** Melee.    
+**Role:** Melee DPS, Melee Tank, Durable.  
+**Weapon:** Sword, Axe, Mace, Spear.  
+**Armor:** Heavy, Shield.  
+**Skills:** Leadership, Sword Mastery, Spear Mastery, Heavy Armor Mastery, Shield Mastery, Endurance.  
+**Abilities:** Endure (hit's don't stop you), Challenge Strike (force target to attack you), Crushing Blow (lowers target's def), Bash (Nuke, Stun).  
+**Base Stats:**
+STR 16 AGI 11 INT 8
+**Stats Growth:**
 STR +a/lvl, AGI +b/lvl, INT +c/lvl.  
-HP: 100 +d/lvl  
-MP: 30 +e/lvl  
-Regen HP: f +g/lvl  
-Regen MP: h +k/lvl  
-Base Movement Speed: l (sec/cell)   
-Base Attack Speed: m (sec/attack)  
-Base weight: n  
-Base inventory slots: o  
+**HP:** 100 +d/lvl  
+**MP:** 30 +e/lvl  
+**Regen HP:** f +g/lvl  
+**Regen MP:** h +k/lvl  
+**Base Movement Speed:** l (sec/cell)   
+**Base Attack Speed:** m (sec/attack)  
+**Base weight:** n  
+**Base inventory slots:** o  
 ![Portrait](https://github.com/LiveAnotherLife/reign-of-reflexions/blob/master/warcraft.jpg?raw=true)
