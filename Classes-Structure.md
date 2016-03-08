@@ -1,4 +1,5 @@
 # Alliance
+
 ## Holy Empire
 
 STR Footman (Human)
@@ -10,12 +11,12 @@ STR Footman (Human)
 AGI Rogue (Human)
 * AGI Corsair (Human)
 * AGI Bard (Human)
-*			INT Priest (Human)
-##### INT Inquisitor (Human)
-##### INT Bishop (Human)
 
+INT Priest (Human)
+* INT Inquisitor (Human)
+* INT Bishop (Human)
 
-Sylvan Brotherhood
+## Sylvan Brotherhood
 
 
 *			STR Blacksmith (Elf)
