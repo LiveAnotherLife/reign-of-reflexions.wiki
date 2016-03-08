@@ -1,14 +1,14 @@
-# Classes:
-## Alliance:
+# Classes
+## Alliance
 ### Holy Empire
-#### STR Footman (Human)
-##### STR Knight (Human)
-##### STR Commander (Human)
-##### STR Paladin (Human)
+STR Footman (Human)
+* STR Knight (Human)
+* STR Commander (Human)
+* STR Paladin (Human)
 * STR Guardian (Human)
-* * AGI Rogue (Human)
-##### AGI Corsair (Human)
-##### AGI Bard (Human)
+AGI Rogue (Human)
+* AGI Corsair (Human)
+* AGI Bard (Human)
 *			INT Priest (Human)
 ##### INT Inquisitor (Human)
 ##### INT Bishop (Human)
