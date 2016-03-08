@@ -96,7 +96,8 @@ INT Shadowmage (Dark Elf/Minotaur)
 * INT Sorcerer (Dark Elf)
 * INT Warlock (Dark Elf/Minotaur)
 
-## Eternal Mortalis
+## Eternal Mortals
+
 STR Black Knight (Human)
 * STR Death Knight (Undead)
 * STR Butcher (Undead)
@@ -116,22 +117,30 @@ INT Acolyte (Human)
 * INT Fate Weaver (Undead)
 
 ## Reign of Chaos
-*			STR Chaos Knight (Cursed)
-*				STR Chaos Lord (Cursed)
-*			STR Juggernaut (Demon)
-*				STR Pit Lord (Demon)
-*				STR Ravager (Demon)
-*			AGI Seducer (Demon)
-*				AGI Tempter (Demon)
-*			AGI Devil (Demon)
-*				AGI Archdevil (Demon)
-*			AGI Ifrit (Demon)
-*				AGI Sultan Ifrit (Demon)
-*			INT Demonist (Cursed)
-*				INT Pyromancer (Cursed)
-*				INT Hellcaller (Cursed)
-*	Neutral:
-*		Black Marsh
+
+STR Chaos Knight (Cursed)
+* STR Chaos Lord (Cursed)
+
+STR Juggernaut (Demon)
+* STR Pit Lord (Demon)
+* STR Ravager (Demon)
+
+AGI Seducer (Demon)
+* AGI Tempter (Demon)
+
+AGI Devil (Demon)
+* AGI Archdevil (Demon)
+
+AGI Ifrit (Demon)
+* AGI Sultan Ifrit (Demon)
+
+INT Demonist (Cursed)
+* INT Pyromancer (Cursed)
+* INT Hellcaller (Cursed)
+
+# Neutral
+
+## Black Marsh
 *			STR Beater (Argon/Gnoll)
 *				STR Vyvern Rider (Argon)
 *				STR Basilisk Rider (Gnoll)
