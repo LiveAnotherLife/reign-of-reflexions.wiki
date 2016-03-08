@@ -6,6 +6,7 @@
 **Role:** Melee DPS, Melee Tank, Durable.  
 **Weapon:** Sword, Axe, Mace, Spear.  
 **Armor:** Heavy, Shield.  
+**Background:** Пехотинцы являются основой армии Священной Империи. Для многих служба в армии становится путевкой в жизнь и дарует возможность дослужиться до высших чинов, выбравшись из бедности. Или, на худой конец, посмотреть на мир. Имперские солдаты проходят хорошую подготовку и отличаются высокой дисциплинированностью, хоть и не блещут при этом интеллектом.  
 **Skills:** Leadership, Sword Mastery, Spear Mastery, Heavy Armor Mastery, Shield Mastery, Endurance.  
 **Abilities:** Endure (hit's don't stop you), Challenge Strike (force target to attack you), Crushing Blow (lowers target's def), Bash (Nuke, Stun).  
 **Base Stats:**
