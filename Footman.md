@@ -9,7 +9,7 @@
 **Skills:** Leadership, Sword Mastery, Spear Mastery, Heavy Armor Mastery, Shield Mastery, Endurance.  
 **Abilities:** Endure (hit's don't stop you), Challenge Strike (force target to attack you), Crushing Blow (lowers target's def), Bash (Nuke, Stun).  
 **Base Stats:**
-STR 16 AGI 11 INT 8
+STR 16 AGI 11 INT 8  
 **Stats Growth:**
 STR +a/lvl, AGI +b/lvl, INT +c/lvl.  
 **HP:** 100 +d/lvl  
