@@ -20,4 +20,4 @@ Base Movement Speed: l (sec/cell)
 Base Attack Speed: m (sec/attack)  
 Base weight: n  
 Base inventory slots: o  
- ![Portrait](https://github.com/LiveAnotherLife/reign-of-reflexions/blob/master/warcraft.jpg?raw=true)  
+![Portrait](https://github.com/LiveAnotherLife/reign-of-reflexions/blob/master/warcraft.jpg?raw=true)
