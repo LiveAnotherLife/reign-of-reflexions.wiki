@@ -15,7 +15,6 @@ AGI Rogue (Human)
 INT Priest (Human)
 * INT Inquisitor (Human)
 * INT Bishop (Human)
-
 ## Sylvan Brotherhood
 
 
