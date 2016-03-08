@@ -1,6 +1,12 @@
-*Classes:
-*	Alliance:
-*		Holy Empire
+Classes:
+
+
+Alliance:
+
+
+Holy Empire
+
+
 *			STR Footman (Human)
 *				STR Knight (Human)
 *				STR Commander (Human)
@@ -12,7 +18,11 @@
 *			INT Priest (Human)
 *				INT Inquisitor (Human)
 *				INT Bishop (Human)
-*		Sylvan Brotherhood
+
+
+Sylvan Brotherhood
+
+
 *			STR Blacksmith (Elf)
 *				STR Mastersmith (Elf)
 *				STR Lunar Lancer (Elf)
@@ -25,6 +35,8 @@
 *			INT Druid (Elf)
 *				INT Shapeshifter (Elf)
 *				INT Elder Druid (Elf)
+
+
 *		Mountain Kingdom
 *			STR Defender (Dwarf)
 *				STR Bear Rider (Dwarf)
