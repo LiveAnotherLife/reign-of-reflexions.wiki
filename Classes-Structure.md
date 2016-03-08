@@ -1,7 +1,7 @@
-Classes:
-	Alliance:
-		Holy Empire
-			STR Footman (Human)
+*Classes:
+*	Alliance:
+*	*	Holy Empire
+*	*		STR Footman (Human)
 				STR Knight (Human)
 				STR Commander (Human)
 				STR Paladin (Human)
