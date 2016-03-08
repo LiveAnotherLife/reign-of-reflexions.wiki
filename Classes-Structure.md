@@ -12,7 +12,7 @@ AGI [Rogue](https://github.com/LiveAnotherLife/reign-of-reflexions/wiki/Rogue) (
 * AGI Corsair (Human)
 * AGI Bard (Human)
 
-INT Priest (Human)
+INT [Priest](https://github.com/LiveAnotherLife/reign-of-reflexions/wiki/Priest) (Human)
 * INT Inquisitor (Human)
 * INT Bishop (Human)
 
