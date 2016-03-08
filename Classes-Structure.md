@@ -83,31 +83,39 @@ INT Shaman (Orc/Troll/Goblin)
 * INT Spirit Speaker (Troll/Goblin)
 
 ## League of Shadows
-*			STR Gatekeeper (Minotaur)
-*				STR Overseer (Minotaur)
-*				STR Bodyguard (Minotaur)
-*			AGI Stalker (Dark Elf)
-*				AGI Assassin (Dark Elf)
-*				AGI Shadow Chaser (Dark Elf)
-*			INT Shadowmage (Dark Elf/Minotaur)
-*				INT Sorcerer (Dark Elf)
-*				INT Warlock (Dark Elf/Minotaur)
-*		Eternal Mortalis
-*			STR Black Knight (Human)
-*				STR Death Knight (Undead)
-*				STR Butcher (Undead)
-*				STR Vampire Lord (Undead)
-*			AGI Vampire (Undead)
-*				AGI Ancient Vampire (Undead)
-*			AGI Ghost (Undead)
-*				AGI Reaper (Undead)
-*				AGI Banshee (Undead)
-*			INT Acolyte (Human)
-*				INT Necromancer (Human)
-*				INT Lich (Undead)
-*				INT Embalmer (Human)
-*				INT Fate Weaver (Undead)
-*		Reign of Chaos
+
+STR Gatekeeper (Minotaur)
+* STR Overseer (Minotaur)
+* STR Bodyguard (Minotaur)
+
+AGI Stalker (Dark Elf)
+* AGI Assassin (Dark Elf)
+* AGI Shadow Chaser (Dark Elf)
+
+INT Shadowmage (Dark Elf/Minotaur)
+* INT Sorcerer (Dark Elf)
+* INT Warlock (Dark Elf/Minotaur)
+
+## Eternal Mortalis
+STR Black Knight (Human)
+* STR Death Knight (Undead)
+* STR Butcher (Undead)
+* STR Vampire Lord (Undead)
+
+AGI Vampire (Undead)
+* AGI Ancient Vampire (Undead)
+
+AGI Ghost (Undead)
+* AGI Reaper (Undead)
+* AGI Banshee (Undead)
+
+INT Acolyte (Human)
+* INT Necromancer (Human)
+* INT Lich (Undead)
+* INT Embalmer (Human)
+* INT Fate Weaver (Undead)
+
+## Reign of Chaos
 *			STR Chaos Knight (Cursed)
 *				STR Chaos Lord (Cursed)
 *			STR Juggernaut (Demon)
