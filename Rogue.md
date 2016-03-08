@@ -1,3 +1,4 @@
+# Rogue
 Translate: Жулик.   
 Main stat: AGI.  
 Race: Human.      
