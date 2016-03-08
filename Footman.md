@@ -1,7 +1,7 @@
 Translate: Пехотинец.  
-Main stat: STR.
-Race: Human.    
-Attack type: Melee.  
+Main stat: STR.  
+Race: Human.      
+Attack type: Melee.    
 Role: Melee DPS, Melee Tank, Durable.  
 Weapon: Sword, Axe, Mace, Spear.  
 Armor: Heavy, Shield.  
