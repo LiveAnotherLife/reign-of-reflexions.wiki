@@ -25,49 +25,64 @@ STR Blacksmith (Elf)
 AGI Blade Dancer (Elf)
 * AGI Death Dancer (Elf)
 * AGI Wind Dancer (Elf)
-*			AGI Scout (Elf)
-*				AGI Sentinel (Elf)
-*				AGI Ranger (Elf)
-*			INT Druid (Elf)
-*				INT Shapeshifter (Elf)
-*				INT Elder Druid (Elf)
 
+AGI Scout (Elf)
+* AGI Sentinel (Elf)
+* AGI Ranger (Elf)
 
-*		Mountain Kingdom
-*			STR Defender (Dwarf)
-*				STR Bear Rider (Dwarf)
-*				STR Panzer Operator (Dwarf)
-*			AGI Pathfinder (Dwarf)
-*				AGI Sniper (Dwarf)
-*				AGI Musketeer (Dwarf)
-*			INT Mechanic (Dwarf)
-*				INT Artificer (Dwarf)
-*				INT Demoman (Dwarf)
-*		Knowledge Circle
-*			STR Adventurer (Man of Sand/Rakshas)
-*				STR Wind Sword (Man of Sand/Rakshas)
-*				STR Battle Mage (Man of Sand)
-*			AGI Technician (Gremlin)
-*				AGI Cannoneer (Gremlin)
-*				AGI Engineer (Gremlin)
-*			INT Alchemist (Man of Sand/Gremlin)
-*				INT Creator (Man of Sand)
-*				INT Golem Master (Man of Sand/Gremlin)
-*			INT Mage (Man of Sand/Rakshas)
-*				INT Sage (Man of Sand/Rakshas)
-*				INT Wizard (Man of Sand)
-*	Horde:
-*		Savage Tribes
-*			STR Grunt (Orc)
-*				STR Warmonger (Orc)
-*				STR Berserk (Orc)
-*			AGI Scavenger (Orc/Troll/Goblin)
-*				AGI Marauder (Orc/Troll)
-*				AGI Saboteur (Troll/Goblin)
-*			INT Shaman (Orc/Troll/Goblin)
-*				INT Blood Priest (Orc/Troll)
-*				INT Spirit Speaker (Troll/Goblin)
-*		League of Shadows
+INT Druid (Elf)
+* INT Shapeshifter (Elf)
+* INT Elder Druid (Elf)
+
+## Mountain Kingdom
+
+STR Defender (Dwarf)
+* STR Bear Rider (Dwarf)
+* STR Panzer Operator (Dwarf)
+
+AGI Pathfinder (Dwarf)
+* AGI Sniper (Dwarf)
+* AGI Musketeer (Dwarf)
+
+INT Mechanic (Dwarf)
+* INT Artificer (Dwarf)
+* INT Demoman (Dwarf)
+
+## Knowledge Circle
+
+STR Adventurer (Man of Sand/Rakshas)
+* STR Wind Sword (Man of Sand/Rakshas)
+* STR Battle Mage (Man of Sand)
+
+AGI Technician (Gremlin)
+* AGI Cannoneer (Gremlin)
+* AGI Engineer (Gremlin)
+
+INT Alchemist (Man of Sand/Gremlin)
+* INT Creator (Man of Sand)
+* INT Golem Master (Man of Sand/Gremlin)
+
+INT Mage (Man of Sand/Rakshas)
+* INT Sage (Man of Sand/Rakshas)
+* INT Wizard (Man of Sand)
+
+# Horde
+
+## Savage Tribes
+
+STR Grunt (Orc)
+* STR Warmonger (Orc)
+* STR Berserk (Orc)
+
+AGI Scavenger (Orc/Troll/Goblin)
+* AGI Marauder (Orc/Troll)
+* AGI Saboteur (Troll/Goblin)
+
+INT Shaman (Orc/Troll/Goblin)
+* INT Blood Priest (Orc/Troll)
+* INT Spirit Speaker (Troll/Goblin)
+
+## League of Shadows
 *			STR Gatekeeper (Minotaur)
 *				STR Overseer (Minotaur)
 *				STR Bodyguard (Minotaur)
