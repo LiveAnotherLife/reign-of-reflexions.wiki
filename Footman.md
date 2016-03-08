@@ -21,4 +21,6 @@ STR +a/lvl, AGI +b/lvl, INT +c/lvl.
 **Base Attack Speed:** m (sec/attack)  
 **Base weight:** n  
 **Base inventory slots:** o  
-![Portrait](https://github.com/LiveAnotherLife/reign-of-reflexions/blob/master/warcraft.jpg?raw=true)
+![Portrait](https://github.com/LiveAnotherLife/reign-of-reflexions/blob/master/warcraft.jpg?raw=true)  
+**Bash** Active Melee Offensive 3 уровня  
+Наносит 20/25/30 урона, шанс оглушения цели 0%/15%/30%, длительность оглушения 0/1.5/3. Перезарядка способности 12/10/8. Затраты магии 8/12/16. 
