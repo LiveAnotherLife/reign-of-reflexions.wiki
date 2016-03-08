@@ -18,4 +18,5 @@ Regen MP: h +k/lvl
 Base Movement Speed: l (sec/cell)   
 Base Attack Speed: m (sec/attack)  
 Base weight: n  
-Base inventory slots: o 
+Base inventory slots: o   
+![art](https://github.com/LiveAnotherLife/reign-of-reflexions/blob/master/37e2021649.jpg?raw=true)
