@@ -1,6 +1,6 @@
-Translate: Жулик. 
-Main stat: AGI.
-Race: Human.    
+Translate: Жулик.   
+Main stat: AGI.  
+Race: Human.      
 Attack type: Melee.  
 Role: Farm, Disable.  
 Weapon: Dagger  
