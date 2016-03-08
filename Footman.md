@@ -1,3 +1,4 @@
+# Footman
 Translate: Пехотинец.  
 Main stat: STR.  
 Race: Human.      
