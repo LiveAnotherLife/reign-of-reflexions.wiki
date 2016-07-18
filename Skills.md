@@ -17,13 +17,37 @@ _хочу:_
 
 _по группам:_
 * защиты
+  * Heavy Armor
+  * Light Armor
+  * Dodge
+  * Shields
+  * Fort
+  * Refl
+  * Will
 * одноручное оружие
+  * Maces
+  * Hand-to-Hand
+  * Throwing
+  * Dual Wield
+  * Long Blades: Swords
+  * Short Blades: Daggers / Katars
+  * Death Strike
 * двуручное оружие
+  * Spears / Polearm
+  * Crossbows
+  * Bows
+  * Staffs
+  * Guns
+  * Two-handed
+  * Axes
 * магические дисциплины
-  * ff
+  * 
 * технические дисциплины
+  * 
 * естественно-научные дисциплины
+  * 
 * социальные дисциплины
+  * 
 
 # Defense
 [STR: 3 AGI: 2 INT: 0] 
