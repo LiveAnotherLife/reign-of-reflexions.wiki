@@ -8,7 +8,7 @@
 > * Класс "Магия" aka INT
 
 # Альянс (Alliance)
-## Священная Империя (Holy Empire)
+## [Священная Империя (Holy Empire)](https://github.com/LiveAnotherLife/reign-of-reflexions/wiki/Holy-Empire)
 
 * KNG Рыцарь (Knight) -> PAL Паладин (Paladin)
 * BRD Бард (Bard) -> MIN Менестрель (Minstrel)
