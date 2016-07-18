@@ -1,22 +1,20 @@
 Навыки - пассивки навроде владения оружием, ношения доспехов, школ магии, добычи руды
 
-Навыки разбиты на группы:
-* Defense (5)
-* Magic (9)
-* Weapons (15)
-* Craft (8)
-* Other (8)
+Навыки разбиты на группы (8):
+* Defenses (7)
+* Magic Schools (7)
+* Magic Disciplines (4)
+* Weapons (8)
+* Military (6)
+* Technical (4)
+* Natural (4)
+* Other (?)
 
 _хочу:_
-* Ботаника (+выращивание)
-* Зоология (+петы +маунты)
-* Actors (танцы и песни)
-* Руны
-* Добыча руды
 * Религия и ритуалы
 
 _по группам:_
-* защиты (Defenses)
+* Защиты (7) (Defenses)
   * Тяжёлая броня (Heavy Armor)
   * Средняя броня (Medium Armor)
   * Реакция (Reflexes)
@@ -24,34 +22,45 @@ _по группам:_
   * Стойкость (Fortification)
   * Сила Воли (Willpower)
   * Парирование (Parry)
-* владение оружием
-  * Maces
-  * Hand-to-Hand
-  * Throwing
-  * Dual Wield
-  * Long Blades: Swords
-  * Short Blades: Daggers / Katars
-  * Death Strike
-  * Spears / Polearm
-  * Crossbows
-  * Bows
-  * Staffs
-  * Guns
-  * Two-handed
-  * Axes
-* магические дисциплины
-  * Mysticism
-  * Magic Amplification
-  * Рунная магия
-  * Алхимия
-* технические дисциплины
-  * Ремонт
-  * Кузнечное дело
-  * Машиностроение
-  * Добыча ресурсов
-* естественно-научные дисциплины
+* Владение Оружием (8) (Weapons)
+  * Дробящее оружие (Maces) _Бумеранги, книги, посохи_
+  * Длинные клинки: (Long Blades) _Swords / Katars?_
+  * Короткие клинки (Short Blades) _Daggers / Katars_
+  * Владение древковым оружием (Polearm)
+  * Стрельба из арбалета (Crossbows)
+  * Стрельба из лука (Bows) _можно объединить с арбалетами, ну если оооочень надо_
+  * Огнестрельное оружие (Guns)
+  * Секиры (Axes)
+* Общие воинские навыки (6) (Military)
+  * Владение двуручным оружием (Two-handed)
+  * Бой двумя руками (Dual Wield)
+  * Метание оружия (Throwing)
+  * Смертельный удар (Death Strike)
+  * Искусство Войны (War Art)
+  * Рукопашный бой (Hand-to-Hand) _кастеты здесь же_
+* Школы Магии (7) (Magic Schools)
+  * Изначальная Магия (Primordial Magic)
+  * Магия Огня (Fire Magic)
+  * Магия Воды (Water Magic) _лёд, холод_
+  * Магия Земли (Earth Magic) _камень_
+  * Магия Воздуха (Air Magic) _электричество_
+  * Магия Тьмы (Dark Magic)
+  * Магия Света (Light Magic)
+* Магические Дисциплины (4) (Magic Disciplines)
+  * Мистицизм (Mysticism)
+  * Усиление магии (Magic Amplification)
+  * Рунная магия (Rune Magic)
+  * Алхимия (Alchemy) _а не наука ли?_
+* Технические Дисциплины (4) (Technical)
+  * Ремонт (Repair)
+  * Кузнечное дело (Smithing)
+  * Машиностроение (Machinery)
+  * Добыча ресурсов _(Mining?)_
+* естественно-научные дисциплины (4) (Natural)
   * Ботаника
   * Зоология
+  * Монстрология
+  * Разведка
 * социальные дисциплины
   * Красноречие (Charisma)
   * Actors
