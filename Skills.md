@@ -20,7 +20,7 @@ _по группам:_
   * Heavy Armor
   * Light Armor
   * Dodge
-  * Shields
+  * Shields; а блок оружием?
   * Fort
   * Refl
   * Will
@@ -41,7 +41,8 @@ _по группам:_
   * Two-handed
   * Axes
 * магические дисциплины
-  * 
+  * Mysticism
+  * Magic Amplification
 * технические дисциплины
   * 
 * естественно-научные дисциплины
