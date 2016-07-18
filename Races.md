@@ -1,6 +1,7 @@
 # Races
  **Holy Empire:** Human (Человек), High Elf (Высокий Эльф)
- **Sylvan Union:** Silvan Elf (Лесной Эльф)
+
+**Sylvan Union:** Silvan Elf (Лесной Эльф)
 
 **Knowledge Circle:** Man of Sand (Человек Песков), Rakshasa (Ракшас), Genie (Джинн), Gremlin (Гремлин)
 
