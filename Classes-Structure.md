@@ -1,12 +1,11 @@
 Общая Структура:
 
-> Сторона конфликта
+> # Сторона конфликта
+> ## Фракция
 
->> Фракция
-
-* Класс "Меч" aka STR
-* Класс "Меч и Магия" aka AGI
-* Класс "Магия" aka INT
+> * Класс "Меч" aka STR
+> * Класс "Меч и Магия" aka AGI
+> * Класс "Магия" aka INT
 
 # Альянс (Alliance)
 ## Священная Империя (Holy Empire)
@@ -15,7 +14,10 @@
 * BRD Бард (Bard) -> MIN Менестрель (Minstrel)
 * PRS Священник (Priest) -> INQ Инквизитор (Inquisitor)
 
-## Лесной Союз (Sylvan Union)  * BD Танцующий с клинками (Blade Dancer) -> BM Мастер Клинка (Blade Master) * HUN Охотник (Hunter) -> RNG Рейнджер (Ranger)
+## Лесной Союз (Sylvan Union)
+
+* BD Танцующий с клинками (Blade Dancer) -> BM Мастер Клинка (Blade Master)
+* HUN Охотник (Hunter) -> RNG Рейнджер (Ranger)
 * DRD Друид (Druid) -> ELD Верховный Друид (Elder Druid)
 
 ## Круг Знаний (Knowledge Circle)
