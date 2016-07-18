@@ -20,11 +20,11 @@ _по группам:_
   * Heavy Armor
   * Light Armor
   * Dodge
-  * Shields; а блок оружием?
+  * Shields
   * Fort
-  * Refl
   * Will
-* одноручное оружие
+  * Парирование
+* владение оружием
   * Maces
   * Hand-to-Hand
   * Throwing
@@ -32,7 +32,6 @@ _по группам:_
   * Long Blades: Swords
   * Short Blades: Daggers / Katars
   * Death Strike
-* двуручное оружие
   * Spears / Polearm
   * Crossbows
   * Bows
