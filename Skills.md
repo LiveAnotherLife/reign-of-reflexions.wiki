@@ -1,9 +1,9 @@
 Навыки разбиты на группы:
-* Defense
-* Magic
-* Weapons
-* Craft
-* Other
+* Defense (5)
+* Magic (9)
+* Weapons (15)
+* Craft (8)
+* Other (8)
 
 # Defense
 [STR: 3 AGI: 2 INT: 0] 
